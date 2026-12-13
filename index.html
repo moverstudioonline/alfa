@@ -1,410 +1,225 @@
 <!DOCTYPE html>
 <html lang="bg">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Здравен център Алфа | Холистично здраве в Костинброд</title>
-    <meta name="description" content="Здравен център Алфа – Костинброд. Холистичен център за здраве под ръководството на д-р Пламенка Томова. Хомеопатия, биорезонанс, компютърна диагностика, масажи и индивидуални терапии.">
-    <meta name="keywords" content="Здравен център Алфа, Костинброд, хомеопатия, биорезонанс, масажи, холистичен център, компютърна диагностика, Юмейхо терапия, хранителни добавки">
-    <meta name="author" content="Здравен център Алфа">
-    <meta name="robots" content="index, follow">
-
-    <!-- Open Graph -->
-    <meta property="og:title" content="Здравен център Алфа | Холистично здраве в Костинброд">
-    <meta property="og:description" content="Холистичен център за здраве под ръководството на д-р Пламенка Томова.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://zdravencentaralfa.pages.dev">
-    <meta property="og:image" content="https://zdravencentaralfa.pages.dev/images/111.webp">
-    <meta property="og:locale" content="bg_BG">
-    <meta property="og:site_name" content="Здравен център Алфа">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Здравен център Алфа | Холистично здраве в Костинброд">
-    <meta name="twitter:description" content="Холистичен център за здраве под ръководството на д-р Пламенка Томова.">
-    <meta name="twitter:image" content="https://zdravencentaralfa.pages.dev/images/111.webp">
-
-    <!-- Favicon (замени с твоя, ако имаш) -->
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="images/111.webp">
-
-    <!-- Canonical -->
-    <link rel="canonical" href="https://zdravencentaralfa.pages.dev">
-
-    <!-- Schema.org LocalBusiness -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "MedicalBusiness",
-      "name": "Здравен център Алфа",
-      "image": "https://zdravencentaralfa.pages.dev/images/111.webp",
-      "telephone": "+359897908801",
-      "email": "healthcentrealfa@gmail.com",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "ул. Славянска 159",
-        "addressLocality": "Костинброд",
-        "postalCode": "2230",
-        "addressCountry": "BG"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 42.81305,
-        "longitude": 23.21592
-      },
-      "url": "https://zdravencentaralfa.pages.dev",
-      "priceRange": "$$",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5.0",
-        "bestRating": "5",
-        "reviewCount": "6"
-      },
-      "openingHours": "Mo-Fr 09:00-13:00"
-    }
-    </script>
-
-    <!-- FAQ Schema -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Какво е холистично здраве?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Холистичното здраве разглежда човека като цяло – тяло, ум и дух, и цели баланс чрез натурални методи." }
-        },
-        {
-          "@type": "Question",
-          "name": "Как да запиша час?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Обадете се на 089 790 8801 или следете Facebook страницата за актуален график." }
-        },
-        {
-          "@type": "Question",
-          "name": "Колко струват услугите?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Цените варират според услугата. Свържете се с нас за актуална информация." }
-        },
-        {
-          "@type": "Question",
-          "name": "Подходящи ли са услугите за деца?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Да, предлагаме индивидуални подходи за всички възрасти, включително деца." }
-        },
-        {
-          "@type": "Question",
-          "name": "Какво е биорезонансна терапия?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Безвреден метод за хармонизиране на организма чрез електромагнитни честоти." }
-        }
-      ]
-    }
-    </script>
-
-    <style>
-        :root {
-            --white: #ffffff;
-            --light-bg: #f7fbfd;
-            --mint: #d9f7ef;
-            --blue-soft: #e8f4ff;
-            --teal-accent: #2bb9a8;
-            --text-main: #1a1a1a;
-            --text-muted: #6b6b6b;
-            --border: #d9e2ec;
-            --radius: 14px;
-            --shadow: 0 8px 22px rgba(0,0,0,0.08);
-            --max-width: 1180px;
-        }
-        body { margin: 0; font-family: "Inter", system-ui, sans-serif; background: var(--light-bg); color: var(--text-main); }
-        .shell { max-width: var(--max-width); margin: 0 auto; padding: 0 18px; }
-        header { background: var(--white); box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 50; }
-        nav { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; }
-        .logo { display: flex; align-items: center; gap: 10px; }
-        .dropdown { position: relative; display: inline-block; }
-        .dropbtn { background: var(--blue-soft); color: var(--text-main); padding: 10px 16px; font-size: 15px; border: 1px solid var(--border); border-radius: var(--radius); cursor: pointer; transition: 0.2s; }
-        .dropbtn:hover { background: var(--mint); }
-        .dropdown-content { display: none; position: absolute; right: 0; background: white; min-width: 180px; box-shadow: var(--shadow); border-radius: var(--radius); border: 1px solid var(--border); z-index: 100; }
-        .dropdown-content a { color: var(--text-main); padding: 12px 16px; text-decoration: none; display: block; transition: 0.2s; }
-        .dropdown-content a:hover { background: var(--blue-soft); }
-        .dropdown:hover .dropdown-content { display: block; }
-        .logo-icon { width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg, var(--mint), var(--blue-soft)); display: flex; align-items: center; justify-content: center; font-weight: 700; color: var(--teal-accent); font-size: 20px; box-shadow: var(--shadow); }
-        .logo-text { font-size: 18px; font-weight: 600; }
-        .nav-cta { padding: 8px 16px; background: var(--teal-accent); color: white; border-radius: var(--radius); text-decoration: none; font-weight: 600; box-shadow: var(--shadow); transition: 0.2s; }
-        .nav-cta:hover { opacity: 0.9; }
-        .hero { padding: 60px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
-        @media(max-width: 900px) { .hero { grid-template-columns: 1fr; } }
-        .hero-title { font-size: 36px; font-weight: 700; margin-bottom: 14px; }
-        .hero-title span { color: var(--teal-accent); }
-        .hero-sub { font-size: 17px; color: var(--text-muted); margin-bottom: 22px; line-height: 1.6; }
-        .hero-cta { display: flex; gap: 14px; flex-wrap: wrap; }
-        .btn-main { background: var(--teal-accent); color: white; padding: 12px 22px; border-radius: var(--radius); text-decoration: none; font-weight: 600; box-shadow: var(--shadow); }
-        .btn-sec { background: var(--blue-soft); color: var(--text-main); padding: 12px 22px; border-radius: var(--radius); text-decoration: none; font-weight: 600; }
-        .hero-card { background: var(--white); padding: 22px; border-radius: var(--radius); box-shadow: var(--shadow); border: 1px solid var(--border); }
-        .hero-img { width: 100%; height: auto; max-height: 420px; object-fit: cover; border-radius: var(--radius); }
-        img { max-width: 100%; height: auto; display: block; }
-        .faq-item { margin-bottom: 12px; }
-        .faq-question { background: var(--blue-soft); padding: 14px; border-radius: var(--radius); cursor: pointer; font-weight: 600; transition: 0.2s; }
-        .faq-question:hover { background: var(--mint); }
-        .faq-answer { display: none; padding: 14px; background: white; border: 1px solid var(--border); border-radius: var(--radius); margin-top: 4px; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Здравен център Алфа | Холистично здраве в Костинброд</title>
+<meta name="description" content="Здравен център „Алфа“ – Костинброд. Единственият по рода си център в района под ръководството на д-р Пламенка Томова: хомеопатия, биорезонанс, компютърна и ехографска диагностика, масажи, Юан Чигонг, йога и балет за деца.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Здравен център Алфа | Холистично здраве в Костинброд">
+<meta property="og:description" content="Холистичен център за здраве под ръководството на д-р Пламенка Томова. ул. „Славянска“ 159–161, Костинброд · 0897 90 88 01">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zdravencentaralfa.pages.dev">
+<meta property="og:image" content="https://zdravencentaralfa.pages.dev/images/111.webp">
+<meta property="og:locale" content="bg_BG">
+<meta property="og:site_name" content="Здравен център Алфа">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Здравен център Алфа | Холистично здраве в Костинброд">
+<meta name="twitter:description" content="Холистичен център за здраве под ръководството на д-р Пламенка Томова.">
+<meta name="twitter:image" content="https://zdravencentaralfa.pages.dev/images/111.webp">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/111.webp">
+<link rel="canonical" href="https://zdravencentaralfa.pages.dev">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MedicalBusiness","name":"Здравен център Алфа","image":"https://zdravencentaralfa.pages.dev/images/111.webp","telephone":"+359897908801","email":"healthcentrealfa@gmail.com","address":{"@type":"PostalAddress","streetAddress":"ул. Славянска 159–161","addressLocality":"Костинброд","postalCode":"2230","addressCountry":"BG"},"url":"https://zdravencentaralfa.pages.dev","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","bestRating":"5","reviewCount":"6"},"sameAs":["https://www.facebook.com/healthcentrealfa"]}
+</script>
+<style>
+:root{--cream:#faf5ea;--paper:#fffdf7;--forest:#1f4d3a;--moss:#5c7a52;--gold:#c9a24b;--bordeaux:#7a2e3f;--ink:#2b2b26;--muted:#6f6a5e;--radius:18px;--shadow:0 10px 28px rgba(31,77,58,.12);--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--forest);line-height:1.2}
+.shell{max-width:var(--max);margin:0 auto;padding:0 18px}
+img{max-width:100%;display:block}
+header{position:sticky;top:0;z-index:50;background:rgba(255,253,247,.96);border-bottom:1px solid #eadfc8;backdrop-filter:blur(6px)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--forest)}
+.logo-mark{width:46px;height:46px;border-radius:50%;background:var(--forest);color:#fff;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:26px;border:2px solid var(--gold)}
+.logo-text{font-family:Georgia,serif;font-size:19px;font-weight:700;line-height:1.15}
+.logo-text small{display:block;font-family:system-ui,sans-serif;font-size:12px;font-weight:400;color:var(--muted);letter-spacing:.04em}
+.nav-links{display:flex;gap:18px;align-items:center}
+.nav-links a{color:var(--ink);text-decoration:none;font-size:15px}
+.nav-links a:hover{color:var(--forest)}
+.nav-cta{background:var(--forest);color:#fff!important;padding:10px 18px;border-radius:999px;font-weight:700;box-shadow:var(--shadow)}
+@media(max-width:860px){.nav-links a:not(.nav-cta){display:none}}
+.hero{padding:56px 0 40px;background:radial-gradient(ellipse at top right,#e9f0dd 0,transparent 55%),radial-gradient(ellipse at bottom left,#f3e5d3 0,transparent 50%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{color:var(--bordeaux);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin:0 0 10px}
+.hero h1{font-size:clamp(32px,5vw,50px);margin:0 0 16px}
+.hero h1 em{color:var(--bordeaux)}
+.hero-sub{font-size:18px;color:#4c473c;margin:0 0 24px;max-width:34em}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:26px}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:700}
+.btn-main{background:var(--forest);color:#fff;box-shadow:var(--shadow)}
+.btn-main:hover{background:#173b2c}
+.btn-ghost{background:transparent;color:var(--forest);border:2px solid var(--gold)}
+.trust{display:flex;gap:22px;flex-wrap:wrap;font-size:15px;color:#4c473c}
+.trust strong{color:var(--forest);font-size:19px;display:block;font-family:Georgia,serif}
+.hero-photo{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff}
+.hero-photo img{width:100%;height:100%;max-height:520px;object-fit:cover}
+section{padding:64px 0}
+.sec-head{max-width:44em;margin-bottom:36px}
+.sec-head h2{font-size:clamp(27px,4vw,38px);margin:0 0 10px}
+.sec-head p{color:var(--muted);font-size:17px;margin:0}
+.lotus{color:var(--gold);font-size:22px;letter-spacing:.5em;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.card{background:var(--paper);border:1px solid #eadfc8;border-radius:var(--radius);padding:26px;box-shadow:0 4px 16px rgba(31,77,58,.06)}
+.card h3{margin:0 0 8px;font-size:21px}
+.card p{margin:0;color:#55503f;font-size:15.5px}
+.card .icon{width:52px;height:52px;border-radius:50%;background:#e9f0dd;display:flex;align-items:center;justify-content:center;font-size:25px;margin-bottom:14px}
+.alt{background:#f1ead9}
+.act-card{background:var(--paper);border:1px solid #eadfc8;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.act-card img{width:100%;height:300px;object-fit:cover;object-position:top}
+.act-body{padding:22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.act-body h3{margin:0;font-size:23px}
+.act-body p{margin:0;color:#55503f;font-size:15.5px}
+.when{margin-top:auto;padding-top:12px;border-top:1px dashed #d8c9a3;font-weight:700;color:var(--forest)}
+.when a{color:var(--bordeaux);text-decoration:none;white-space:nowrap}
+.team-card{text-align:center}
+.avatar{width:84px;height:84px;margin:0 auto 14px;border-radius:50%;background:linear-gradient(135deg,#e9f0dd,#f3e5d3);border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:27px;color:var(--forest);font-weight:700}
+.review-stars{color:var(--gold);font-size:19px;letter-spacing:.15em}
+.quote{font-family:Georgia,serif;font-size:18px;color:#3d3a30}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:800px){.contact-grid{grid-template-columns:1fr}}
+.big-phone{font-family:Georgia,serif;font-size:clamp(26px,4vw,36px);color:var(--forest);text-decoration:none;font-weight:700}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.gallery img{width:100%;height:230px;object-fit:cover;border-radius:var(--radius);border:4px solid #fff;box-shadow:var(--shadow)}
+.faq-item{margin-bottom:12px}
+.faq-q{background:var(--paper);border:1px solid #eadfc8;padding:16px 20px;border-radius:var(--radius);cursor:pointer;font-weight:700;color:var(--forest);font-family:Georgia,serif;font-size:17px}
+.faq-a{display:none;padding:16px 20px;color:#55503f}
+.cta-band{background:var(--forest);color:#f5efe0;text-align:center;padding:56px 0}
+.cta-band h2{color:#fff;font-size:clamp(26px,4vw,36px);margin:0 0 12px}
+.cta-band p{margin:0 auto 24px;max-width:38em;color:#dfe8d8}
+.cta-band .btn-main{background:var(--gold);color:#2b2108}
+footer{background:#173b2c;color:#cfdcc9;padding:34px 0;font-size:14.5px}
+footer a{color:#e9d9ae;text-decoration:none}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+.call-fab{display:none}
+@media(max-width:700px){.call-fab{display:flex;position:fixed;right:16px;bottom:16px;z-index:60;background:var(--bordeaux);color:#fff;text-decoration:none;font-weight:700;padding:15px 22px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,.28)}}
+</style>
 </head>
 <body>
-<header>
-    <div class="shell">
-        <nav>
-            <div class="logo">
-                <div class="logo-icon" aria-label="Лого на Здравен център Алфа">A</div>
-                <div class="logo-text">Здравен център Алфа</div>
-            </div>
-            <div class="dropdown">
-                <button class="dropbtn" aria-label="Отвори меню">Меню ▾</button>
-                <div class="dropdown-content">
-                    <a href="#services">Услуги</a>
-                    <a href="#team">Екип</a>
-                    <a href="#reviews">Отзиви</a>
-                    <a href="#schedule">График</a>
-                    <a href="#contact">Контакти</a>
-                    <a href="#gallery">Снимки</a>
-                    <a href="#faq">ЧЗВ</a>
-                </div>
-            </div>
-            <a class="nav-cta" href="tel:0897908801">089 790 8801</a>
-        </nav>
-    </div>
-</header>
+<header><div class="shell"><nav>
+<a class="logo" href="#top"><span class="logo-mark">α</span><span class="logo-text">Здравен център „Алфа“<small>Костинброд · холистично здраве</small></span></a>
+<div class="nav-links">
+<a href="#services">Услуги</a><a href="#activities">Занимания</a><a href="#team">Екип</a><a href="#reviews">Отзиви</a><a href="#contact">Контакти</a>
+<a class="nav-cta" href="tel:+359897908801">☎ 0897 90 88 01</a>
+</div></nav></div></header>
 
-<section class="hero">
-    <div class="shell">
-        <div>
-            <h1 class="hero-title">Холистичен здравен център <span>„Алфа“</span></h1>
-            <p class="hero-sub">
-                Център за холистично здраве в Костинброд, ръководен от д-р Пламенка Томова и нейния екип.<br>
-                Предлагаме хомеопатия, биорезонанс, компютърна диагностика, масажи и индивидуални терапии.
-            </p>
-            <div class="hero-cta">
-                <a href="tel:0897908801" class="btn-main">Запази час</a>
-                <a href="#services" class="btn-sec">Виж услугите</a>
-            </div>
-        </div>
-        <div class="hero-card">
-            <img src="images/222.webp" alt="Интериор на Здравен център Алфа, Костинброд" class="hero-img" loading="lazy">
-        </div>
-    </div>
-</section>
+<div class="hero" id="top"><div class="shell"><div class="hero-grid">
+<div>
+<p class="eyebrow">Костинброд · ул. „Славянска“ 159–161</p>
+<h1>Здравето е цялост. <em>Ние се грижим за цялото.</em></h1>
+<p class="hero-sub">„Алфа“ е единственият по рода си център в района — под ръководството на д-р Пламенка Томова и нейния екип. Хомеопатия, биорезонанс, компютърна и ехографска диагностика, масажи и занимания за възрастни и деца, с внимание към човека, а не само към симптома.</p>
+<div class="hero-cta">
+<a class="btn btn-main" href="tel:+359897908801">Запазете час: 0897 90 88 01</a>
+<a class="btn btn-ghost" href="#activities">Вижте заниманията</a>
+</div>
+<div class="trust">
+<div><strong>5,0 ★</strong>оценка в Google</div>
+<div><strong>96%</strong>препоръчват ни във Facebook</div>
+<div><strong>1 800+</strong>последователи на страницата</div>
+</div>
+</div>
+<div class="hero-photo"><img src="images/111.webp" alt="Чакалнята на Здравен център Алфа в Костинброд"></div>
+</div></div></div>
 
-<section id="services" style="padding:60px 0;">
-    <div class="shell">
-        <h2 style="font-size:28px; font-weight:700; margin-bottom:10px;">Нашите услуги</h2>
-        <p style="color:var(--text-muted); margin-bottom:30px; font-size:16px;">
-            В „Алфа“ предлагаме комбинация от холистични и допълващи методи, насочени към баланс, комфорт и подкрепа на здравето.
-        </p>
-        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:22px;">
-            <div style="background:white; padding:20px; border-radius:var(--radius); border:1px solid var(--border); box-shadow:var(--shadow);">
-                <h3 style="font-size:20px; margin-bottom:8px;">Компютърна диагностика</h3>
-                <p style="color:var(--text-muted); font-size:15px;">Диагностика с апарати Life Stream и Sensitiv 500 Imago, даваща цялостен поглед върху състоянието на организма.</p>
-            </div>
-            <div style="background:white; padding:20px; border-radius:var(--radius); border:1px solid var(--border); box-shadow:var(--shadow);">
-                <h3 style="font-size:20px; margin-bottom:8px;">Биорезонансна терапия</h3>
-                <p style="color:var(--text-muted); font-size:15px;">Процедури, насочени към хармонизиране и подпомагане на естествените процеси в организма чрез честотен баланс.</p>
-            </div>
-            <div style="background:white; padding:20px; border-radius:var(--radius); border:1px solid var(--border); box-shadow:var(--shadow);">
-                <h3 style="font-size:20px; margin-bottom:8px;">Хомеопатия</h3>
-                <p style="color:var(--text-muted); font-size:15px;">Индивидуално подбрани хомеопатични средства, съобразени с цялостния профил на човека.</p>
-            </div>
-            <div style="background:white; padding:20px; border-radius:var(--radius); border:1px solid var(--border); box-shadow:var(--shadow);">
-                <h3 style="font-size:20px; margin-bottom:8px;">Класически и лечебни масажи</h3>
-                <p style="color:var(--text-muted); font-size:15px;">Масажи за отпускане, освобождаване на напрежение и подобряване на подвижността.</p>
-            </div>
-            <div style="background:white; padding:20px; border-radius:var(--radius); border:1px solid var(--border); box-shadow:var(--shadow);">
-                <h3 style="font-size:20px; margin-bottom:8px;">Юмейхо терапия</h3>
-                <p style="color:var(--text-muted); font-size:15px;">Мануален метод за възстановяване на стойката, подвижността и енергийния баланс.</p>
-            </div>
-            <div style="background:white; padding:20px; border-radius:var(--radius); border:1px solid var(--border); box-shadow:var(--shadow);">
-                <h3 style="font-size:20px; margin-bottom:8px;">Консултации за хранителни добавки</h3>
-                <p style="color:var(--text-muted); font-size:15px;">Насоки за избор на добавки според индивидуалните нужди – енергия, имунитет, възстановяване.</p>
-            </div>
-            <div style="background:white; padding:20px; border-radius:var(--radius); border:1px solid var(--border); box-shadow:var(--shadow);">
-                <h3 style="font-size:20px; margin-bottom:8px;">Ехографска диагностика</h3>
-                <p style="color:var(--text-muted); font-size:15px;">Преглед при д-р Томова с ехографска диагностика, оценка на лабораторни изследвания и индивидуални препоръки.</p>
-            </div>
-            <div style="background:white; padding:20px; border-radius:var(--radius); border:1px solid var(--border); box-shadow:var(--shadow);">
-                <h3 style="font-size:20px; margin-bottom:8px;">Лечебна гимнастика</h3>
-                <p style="color:var(--text-muted); font-size:15px;">Упражнения за подвижност, стойка и възстановяване, съобразени с индивидуалното състояние.</p>
-            </div>
-        </div>
-    </div>
-</section>
+<section id="services"><div class="shell">
+<div class="sec-head"><div class="lotus">❦</div><h2>Нашите услуги</h2>
+<p>Комбинация от медицински опит и допълващи методи — за баланс, комфорт и подкрепа на здравето във всяка възраст.</p></div>
+<div class="grid">
+<div class="card"><div class="icon">🩺</div><h3>Преглед при д-р Томова</h3><p>Първоначален и контролни прегледи с ехографска диагностика, оценка на лабораторни изследвания и индивидуални препоръки. Работим само с предварително записани часове.</p></div>
+<div class="card"><div class="icon">💻</div><h3>Компютърна диагностика</h3><p>Диагностика с апарати Life Stream и Sensitiv 500 Imago — цялостен поглед върху състоянието на организма, без болка и без облъчване.</p></div>
+<div class="card"><div class="icon">🌿</div><h3>Биорезонансна терапия</h3><p>Процедури за хармонизиране и подпомагане на естествените процеси в организма чрез честотен баланс.</p></div>
+<div class="card"><div class="icon">⚗️</div><h3>Хомеопатия</h3><p>Индивидуално подбрани хомеопатични средства, съобразени с цялостния профил на човека — за възрастни и деца.</p></div>
+<div class="card"><div class="icon">🤲</div><h3>Масажи и юмейхо</h3><p>Класически и лечебни масажи и юмейхо терапия за отпускане, стойка и подвижност. Нено Петров гостува в центъра няколко пъти месечно.</p></div>
+<div class="card"><div class="icon">🧘</div><h3>Лечебна гимнастика</h3><p>Упражнения за подвижност, стойка и възстановяване, съобразени с индивидуалното състояние.</p></div>
+<div class="card"><div class="icon">🍃</div><h3>Хранителни добавки</h3><p>Консултации и насоки за избор на добавки според нуждите — енергия, имунитет, възстановяване.</p></div>
+<div class="card"><div class="icon">👨‍👩‍👧</div><h3>За цялото семейство</h3><p>Индивидуален подход за всички възрасти, включително деца — от прегледа до редовните занимания в центъра.</p></div>
+</div></div></section>
 
-<section id="team" style="padding:60px 0; background:var(--blue-soft);">
-    <div class="shell">
-        <h2 style="font-size:28px; font-weight:700; margin-bottom:10px;">Нашият екип</h2>
-        <p style="color:var(--text-muted); margin-bottom:30px; font-size:16px;">
-            Екип от специалисти, обединени от идеята за внимателен и цялостен подход към човека.
-        </p>
-        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:22px;">
-            <div style="background:white; padding:20px; border-radius:var(--radius); border:1px solid var(--border); box-shadow:var(--shadow); text-align:center;">
-                <div style="width:80px; height:80px; margin:0 auto 12px; border-radius:50%; background:var(--mint); display:flex; align-items:center; justify-content:center; font-weight:700; color:var(--teal-accent); font-size:22px;">ПТ</div>
-                <h3 style="font-size:20px; margin-bottom:6px;">Д-р Пламенка Томова</h3>
-                <p style="color:var(--text-muted); font-size:15px;">Вътрешни болести · Белодробни болести · Хомеопатия</p>
-            </div>
-            <div style="background:white; padding:20px; border-radius:var(--radius); border:1px solid var(--border); box-shadow:var(--shadow); text-align:center;">
-                <div style="width:80px; height:80px; margin:0 auto 12px; border-radius:50%; background:var(--mint); display:flex; align-items:center; justify-content:center; font-weight:700; color:var(--teal-accent); font-size:22px;">СТ</div>
-                <h3 style="font-size:20px; margin-bottom:6px;">Силвия Томова-Новкова</h3>
-                <p style="color:var(--text-muted); font-size:15px;">Хомеопатия · Биорезонанс · Електронна гем терапия</p>
-            </div>
-            <div style="background:white; padding:20px; border-radius:var(--radius); border:1px solid var(--border); box-shadow:var(--shadow); text-align:center;">
-                <div style="width:80px; height:80px; margin:0 auto 12px; border-radius:50%; background:var(--mint); display:flex; align-items:center; justify-content:center; font-weight:700; color:var(--teal-accent); font-size:22px;">СИ</div>
-                <h3 style="font-size:20px; margin-bottom:6px;">Силвер Илиев</h3>
-                <p style="color:var(--text-muted); font-size:15px;">Класически и лечебни масажи · Юмейхо</p>
-            </div>
-            <div style="background:white; padding:20px; border-radius:var(--radius); border:1px solid var(--border); box-shadow:var(--shadow); text-align:center;">
-                <div style="width:80px; height:80px; margin:0 auto 12px; border-radius:50%; background:var(--mint); display:flex; align-items:center; justify-content:center; font-weight:700; color:var(--teal-accent); font-size:22px;">СП</div>
-                <h3 style="font-size:20px; margin-bottom:6px;">Силвия Предоева</h3>
-                <p style="color:var(--text-muted); font-size:15px;">Консултант хранителни добавки</p>
-            </div>
-        </div>
-    </div>
-</section>
+<section id="activities" class="alt"><div class="shell">
+<div class="sec-head"><div class="lotus">❦</div><h2>Редовни занимания в центъра</h2>
+<p>Групови практики за възрастни и деца всяка седмица. Актуалният график и обявите се публикуват във <a href="https://www.facebook.com/healthcentrealfa" target="_blank" rel="noopener" style="color:var(--bordeaux)">Facebook страницата</a> на центъра.</p></div>
+<div class="grid">
+<article class="act-card"><img src="images/qigong.webp" alt="Юан Чигонг в Здравен център Алфа" loading="lazy"><div class="act-body">
+<h3>Юан Чигонг</h3><p>Ефирна и красива практика за дълбоко единение с първичната енергия, природата и космоса. Водеща: Росица Петрова, инструктор по чигонг.</p>
+<p class="when">Сряда 18:45 · Неделя 11:30<br>Записване: <a href="tel:+359888860412">0888 86 04 12</a></p></div></article>
+<article class="act-card"><img src="images/yoga-deca.webp" alt="Йога за деца в Здравен център Алфа" loading="lazy"><div class="act-body">
+<h3>Йога за деца</h3><p>Забавни и полезни занимания за деца от 4 години — движение, дишане и концентрация чрез игра. Водеща: Елизабет Иванова.</p>
+<p class="when">Вторник и петък 17:30–18:30<br>Записване: <a href="tel:+359893429081">0893 42 90 81</a></p></div></article>
+<article class="act-card"><img src="images/balet.webp" alt="Балет за деца — студио Тиара в Здравен център Алфа" loading="lazy"><div class="act-body">
+<h3>Балет за деца</h3><p>Балетно студио „Тиара“ гостува в центъра. За деца от 4 до 8 години, първият урок е безплатен.</p>
+<p class="when">Понеделник и сряда 17:30–18:30<br>Записване: <a href="tel:+359889902730">0889 902 730</a></p></div></article>
+<article class="act-card"><img src="images/biologika.webp" alt="Школа БиоЛогика с д-р Пламенка Томова" loading="lazy"><div class="act-body">
+<h3>Школа „БиоЛогика“</h3><p>Модулна школа, водена лично от д-р Пламенка Томова — срещи и лекции за здравето, без задължително участие във всички модули.</p>
+<p class="when">Датите се обявяват във Facebook<br>Информация: <a href="tel:+359897908801">0897 90 88 01</a></p></div></article>
+</div></div></section>
 
-<section id="reviews" style="padding:60px 0;">
-    <div class="shell">
-        <h2 style="font-size:28px; font-weight:700; margin-bottom:10px;">Отзиви</h2>
-        <p style="color:var(--text-muted); margin-bottom:30px; font-size:16px;">
-            Обща оценка в Google: <strong>5.0 от 6 отзива</strong>, а във Facebook <strong>96% препоръчват центъра</strong> (26 отзива). Благодарим на всички пациенти за доверието!
-        </p>
-        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:22px;">
-           
-            <div style="background:white; padding:20px; border-radius:var(--radius); border:1px solid var(--border); box-shadow:var(--shadow);">
-                <h3 style="font-size:18px; margin-bottom:6px;">Ionel Ilieva</h3>
-                <p style="color:var(--text-muted); font-size:15px;">„Страхотно отношение и професионализъм. Препоръчвам!“</p>
-            </div>
-            <div style="background:white; padding:20px; border-radius:var(--radius); border:1px solid var(--border); box-shadow:var(--shadow);">
-                <h3 style="font-size:18px; margin-bottom:6px;">Alexander Karadzhov</h3>
-                <p style="color:var(--text-muted); font-size:15px;">„Много съм доволен от услугите и вниманието към пациента.“</p>
-            </div>
-        </div>
-        <div style="margin-top:40px; text-align:center;">
-            <a href="https://g.co/kgs/AYcHMavX23q0OgGig" target="_blank" class="btn-main" style="display:inline-block;">Вижте всички отзиви в Google</a>
-        </div>
-    </div>
-</section>
+<section id="team"><div class="shell">
+<div class="sec-head"><div class="lotus">❦</div><h2>Нашият екип</h2>
+<p>Специалисти, обединени от идеята за внимателен и цялостен подход към човека.</p></div>
+<div class="grid">
+<div class="card team-card"><div class="avatar">ПТ</div><h3>Д-р Пламенка Томова</h3><p>Вътрешни болести · Белодробни болести · Хомеопатия<br>Ръководител на центъра</p></div>
+<div class="card team-card"><div class="avatar">СТ</div><h3>Силвия Томова-Новкова</h3><p>Хомеопатия · Биорезонанс · Електронна гем терапия</p></div>
+<div class="card team-card"><div class="avatar">СИ</div><h3>Силвер Илиев</h3><p>Класически и лечебни масажи · Юмейхо · Лечебна гимнастика</p></div>
+<div class="card team-card"><div class="avatar">СП</div><h3>Силвия Предоева</h3><p>Консултант хранителни добавки</p></div>
+</div></div></section>
 
+<section id="reviews" class="alt"><div class="shell">
+<div class="sec-head"><div class="lotus">❦</div><h2>Какво казват пациентите</h2>
+<p>Оценка <strong>5,0 от 6 отзива в Google</strong> и <strong>96% препоръки във Facebook</strong> (26 отзива). Благодарим за доверието!</p></div>
+<div class="grid">
+<div class="card"><div class="review-stars">★★★★★</div><p class="quote">„Страхотно отношение и професионализъм. Препоръчвам!“</p><p><strong>Ionel Ilieva</strong> · отзив в Google</p></div>
+<div class="card"><div class="review-stars">★★★★★</div><p class="quote">„Много съм доволен от услугите и вниманието към пациента.“</p><p><strong>Alexander Karadzhov</strong> · отзив в Google</p></div>
+<div class="card"><div class="review-stars">★★★★★</div><p class="quote">Вашият отзив помага на други хора от Костинброд и района да ни намерят.</p><p><a href="https://g.co/kgs/AYcHMavX23q0OgGig" target="_blank" rel="noopener" style="color:var(--bordeaux);font-weight:700">Вижте всички отзиви в Google →</a></p></div>
+</div></div></section>
 
-<section id="activities" style="padding:60px 0;">
-    <div class="shell">
-        <h2 style="font-size:28px; font-weight:700; margin-bottom:10px;">Редовни занимания в центъра</h2>
-        <p style="color:var(--text-muted); margin-bottom:30px; font-size:16px;">
-            Освен прегледите и терапии, в „Алфа“ се провеждат групови занимания за възрастни и деца. Актуалният график се публикува във <a href="https://www.facebook.com/healthcentrealfa" target="_blank" style="color:var(--teal-accent);">Facebook страницата</a> на центъра.
-        </p>
-        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:22px;">
-            <div style="background:white; padding:20px; border-radius:var(--radius); border:1px solid var(--border); box-shadow:var(--shadow);">
-                <h3 style="font-size:20px; margin-bottom:8px;">Юан Чигонг</h3>
-                <p style="color:var(--text-muted); font-size:15px;">Занимания с Росица Петрова всяка сряда от 18:45 ч. и всяка неделя от 11:30 ч.</p>
-            </div>
-            <div style="background:white; padding:20px; border-radius:var(--radius); border:1px solid var(--border); box-shadow:var(--shadow);">
-                <h3 style="font-size:20px; margin-bottom:8px;">Йога за деца</h3>
-                <p style="color:var(--text-muted); font-size:15px;">За деца от 5 до 10 години, всеки петък от 17:30 до 18:30 ч.</p>
-            </div>
-            <div style="background:white; padding:20px; border-radius:var(--radius); border:1px solid var(--border); box-shadow:var(--shadow);">
-                <h3 style="font-size:20px; margin-bottom:8px;">Балет за деца</h3>
-                <p style="color:var(--text-muted); font-size:15px;">За деца от 5 до 12 години, всеки понеделник и сряда от 18:30 до 19:30 ч. Записване: <a href="tel:0894777001" style="color:var(--teal-accent); text-decoration:none;">0894 777 001</a>.</p>
-            </div>
-            <div style="background:white; padding:20px; border-radius:var(--radius); border:1px solid var(--border); box-shadow:var(--shadow);">
-                <h3 style="font-size:20px; margin-bottom:8px;">Школа „БиоЛогика“</h3>
-                <p style="color:var(--text-muted); font-size:15px;">Ежемесечни срещи и лекции с д-р Даниела Томова, без задължително участие във всички.</p>
-            </div>
-        </div>
-    </div>
-</section>
+<section id="gallery"><div class="shell">
+<div class="sec-head"><div class="lotus">❦</div><h2>Снимки от центъра</h2>
+<p>Светли кабинети, спокойна атмосфера и апаратура за диагностика — заповядайте да се уверите сами.</p></div>
+<div class="gallery">
+<img src="images/333.webp" alt="Компютърна диагностика в Здравен център Алфа" loading="lazy">
+<img src="images/111.webp" alt="Чакалня в Здравен център Алфа" loading="lazy">
+<img src="images/222.webp" alt="Интериор на Здравен център Алфа" loading="lazy">
+<img src="images/444.webp" alt="Диагностичен кабинет в Здравен център Алфа" loading="lazy">
+<img src="images/555.webp" alt="Апаратура за биорезонансна диагностика" loading="lazy">
+</div></div></section>
 
-<section id="schedule" style="padding:60px 0; background:var(--mint);">
-    <div class="shell">
-        <h2 style="font-size:28px; font-weight:700; margin-bottom:10px;">Работно време и записване</h2>
-        <p style="color:var(--text-muted); margin-bottom:30px; font-size:16px;">
-            Работим само с предварително записани часове. Актуалният график се публикува редовно във Facebook страницата.
-        </p>
-        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:22px;">
-            <div style="background:white; padding:22px; border-radius:var(--radius); border:1px solid var(--border); box-shadow:var(--shadow);">
-                <h3 style="font-size:20px; margin-bottom:12px;">Записване на час</h3>
-                <div style="margin-bottom:10px;"><strong>Първоначален преглед:</strong><br>Всеки понеделник · 09:00 – 13:00 ч.</div>
-                <div style="margin-bottom:10px;"><strong>Контролни прегледи:</strong><br>Всеки работен ден · 09:00 – 13:00 ч.</div>
-            </div>
-            <div id="contact" style="background:white; padding:22px; border-radius:var(--radius); border:1px solid var(--border); box-shadow:var(--shadow);">
-                <h3 style="font-size:20px; margin-bottom:12px;">Контакти</h3>
-                <p style="margin-bottom:10px;"><strong>Адрес:</strong><br>ул. „Славянска“ 159–161<br>2230 Костинброд, България</p>
-                <p style="margin-bottom:10px;"><strong>Телефон:</strong><br><a href="tel:0897908801" style="color:var(--teal-accent); text-decoration:none;">089 790 8801</a></p>
-                <p style="margin-bottom:10px;"><strong>Имейл:</strong><br><a href="mailto:healthcentrealfa@gmail.com" style="color:var(--teal-accent); text-decoration:none;">healthcentrealfa@gmail.com</a></p>
-                <p style="margin-bottom:10px;"><strong>Facebook:</strong><br><a href="https://www.facebook.com/healthcentrealfa" target="_blank" style="color:var(--teal-accent); text-decoration:none;">facebook.com/healthcentrealfa</a></p>
-                <div style="margin-top:16px;">
-                   
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
+<section id="contact" class="alt"><div class="shell">
+<div class="sec-head"><div class="lotus">❦</div><h2>Записване и контакти</h2>
+<p>Работим само с предварително записани часове. Първоначален преглед — всеки понеделник 09:00–13:00, контролни прегледи — всеки работен ден 09:00–13:00. Актуалният график се публикува във Facebook.</p></div>
+<div class="contact-grid">
+<div class="card"><h3>Обадете се</h3><p><a class="big-phone" href="tel:+359897908801">0897 90 88 01</a></p>
+<p>Имейл: <a href="mailto:healthcentrealfa@gmail.com" style="color:var(--bordeaux)">healthcentrealfa@gmail.com</a><br>
+Facebook: <a href="https://www.facebook.com/healthcentrealfa" target="_blank" rel="noopener" style="color:var(--bordeaux)">facebook.com/healthcentrealfa</a></p></div>
+<div class="card"><h3>Адрес</h3><p style="font-size:18px">ул. „Славянска“ 159–161<br>2230 Костинброд</p>
+<p><a href="https://www.google.com/maps/search/?api=1&query=Здравен+център+Алфа+Костинброд+Славянска+159" target="_blank" rel="noopener" style="color:var(--bordeaux);font-weight:700">Упътване в Google Maps →</a></p></div>
+</div></div></section>
 
-<section id="gallery" style="padding:60px 0;">
-    <div class="shell">
-        <h2 style="font-size:28px; font-weight:700; margin-bottom:10px;">Снимки от центъра</h2>
-        <p style="color:var(--text-muted); margin-bottom:30px; font-size:16px;">
-            Поглед към атмосферата, кабинетите и екипа на „Алфа“.
-        </p>
-        <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:22px;">
-            <img src="images/222.webp" alt="Здравен център Алфа" style="border-radius:var(--radius); height:200px; object-fit:cover;" loading="lazy">
-            <img src="images/333.webp" alt="Компютърна диагностика в Здравен център Алфа" style="border-radius:var(--radius); height:200px; object-fit:cover;" loading="lazy">
-            <img src="images/111.webp" alt="Чакалня в Здравен център Алфа" style="border-radius:var(--radius); height:200px; object-fit:cover;" loading="lazy">
-            <img src="images/444.webp" alt="Диагностичен кабинет в Здравен център Алфа" style="border-radius:var(--radius); height:200px; object-fit:cover;" loading="lazy">
-            <img src="images/555.webp" alt=" Здравен център Алфа" style="border-radius:var(--radius); height:200px; object-fit:cover;" loading="lazy">
-        </div>
-    </div>
-</section>
+<section id="faq"><div class="shell">
+<div class="sec-head"><div class="lotus">❦</div><h2>Често задавани въпроси</h2></div>
+<div class="faq-item"><div class="faq-q">Как да запиша час?</div><div class="faq-a">Обадете се на 0897 90 88 01. Работим само с предварително записани часове, а актуалният график за прегледите се публикува във Facebook страницата на центъра.</div></div>
+<div class="faq-item"><div class="faq-q">Какво включва първоначалният преглед?</div><div class="faq-a">Преглед при д-р Томова с ехографска диагностика, оценка на лабораторни изследвания и индивидуални препоръки. Ако имате скорошни изследвания, носете ги със себе си.</div></div>
+<div class="faq-item"><div class="faq-q">Подходящи ли са услугите за деца?</div><div class="faq-a">Да. Освен индивидуалния подход за всички възрасти, в центъра има йога за деца от 4 години и балет за деца от 4 до 8 години.</div></div>
+<div class="faq-item"><div class="faq-q">Какво е биорезонансна терапия?</div><div class="faq-a">Допълващ метод за хармонизиране на организма чрез честотен баланс. Диагностиката с Life Stream и Sensitiv 500 Imago е безболезнена и неинвазивна.</div></div>
+<div class="faq-item"><div class="faq-q">Колко струват услугите?</div><div class="faq-a">Цените зависят от услугата и индивидуалния план. Обадете се на 0897 90 88 01 за актуална информация.</div></div>
+</div></section>
 
-<section id="faq" style="padding:60px 0; background:var(--blue-soft);">
-    <div class="shell">
-        <h2 style="font-size:28px; font-weight:700; margin-bottom:10px;">Често задавани въпроси</h2>
-        <p style="color:var(--text-muted); margin-bottom:30px; font-size:16px;">
-            Отговори на най-често задаваните въпроси за нашите услуги.
-        </p>
-        <div class="faq-item">
-            <div class="faq-question" onclick="this.nextElementSibling.style.display = (this.nextElementSibling.style.display === 'block') ? 'none' : 'block';">Какво е холистично здраве?</div>
-            <div class="faq-answer">Холистичното здраве разглежда човека като цяло – тяло, ум и дух, и цели баланс чрез натурални методи.</div>
-        </div>
-        <div class="faq-item">
-            <div class="faq-question" onclick="this.nextElementSibling.style.display = (this.nextElementSibling.style.display === 'block') ? 'none' : 'block';">Как да запиша час?</div>
-            <div class="faq-answer">Обадете се на 089 790 8801 или следете Facebook страницата за актуален график.</div>
-        </div>
-        <div class="faq-item">
-            <div class="faq-question" onclick="this.nextElementSibling.style.display = (this.nextElementSibling.style.display === 'block') ? 'none' : 'block';">Колко струват услугите?</div>
-            <div class="faq-answer">Цените варират според услугата. Свържете се с нас за актуална информация.</div>
-        </div>
-        <div class="faq-item">
-            <div class="faq-question" onclick="this.nextElementSibling.style.display = (this.nextElementSibling.style.display === 'block') ? 'none' : 'block';">Подходящи ли са услугите за деца?</div>
-            <div class="faq-answer">Да, предлагаме индивидуални подходи за всички възрасти, включително деца.</div>
-        </div>
-        <div class="faq-item">
-            <div class="faq-question" onclick="this.nextElementSibling.style.display = (this.nextElementSibling.style.display === 'block') ? 'none' : 'block';">Какво е биорезонансна терапия?</div>
-            <div class="faq-answer">Безвреден метод за хармонизиране на организма чрез електромагнитни честоти.</div>
-        </div>
-    </div>
-</section>
+<div class="cta-band"><div class="shell">
+<h2>Готови ли сте да се погрижите за здравето си цялостно?</h2>
+<p>Запазете час за преглед или се запишете за занимание. Екипът на „Алфа“ ви очаква в Костинброд.</p>
+<a class="btn btn-main" href="tel:+359897908801">☎ 0897 90 88 01</a>
+</div></div>
 
-<footer style="background:white; padding:30px 0; border-top:1px solid var(--border); margin-top:40px;">
-    <div class="shell" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; font-size:14px; color:var(--text-muted);">
-        <div>© 2026 Здравен център Алфа, Костинброд. Всички права запазени.</div>
-        <div style="display:flex; gap:20px;">
-            <a href="#top" style="color:var(--teal-accent); text-decoration:none;">Начало</a>
-            <a href="#services" style="color:var(--teal-accent); text-decoration:none;">Услуги</a>
-            <a href="#contact" style="color:var(--teal-accent); text-decoration:none;">Контакти</a>
-        </div>
-    </div>
-</footer>
-
+<footer><div class="shell"><div class="foot">
+<div>© 2026 Здравен център „Алфа“, Костинброд · ул. „Славянска“ 159–161</div>
+<div><a href="#services">Услуги</a> · <a href="#activities">Занимания</a> · <a href="#contact">Контакти</a> · <a href="https://www.facebook.com/healthcentrealfa" target="_blank" rel="noopener">Facebook</a></div>
+<div>Сайтът е изработен от <a href="https://moverstudio.online" target="_blank" rel="noopener">MOVER Studio</a></div>
+</div></div></footer>
+<a class="call-fab" href="tel:+359897908801">☎ Обади се</a>
 <script>
-    // Прост JS за отваряне/затваряне на ЧЗВ (без външни библиотеки)
-    document.querySelectorAll('.faq-question').forEach(item => {
-        item.addEventListener('click', () => {
-            const answer = item.nextElementSibling;
-            answer.style.display = (answer.style.display === 'block') ? 'none' : 'block';
-        });
-    });
+document.querySelectorAll('.faq-q').forEach(function(q){q.addEventListener('click',function(){var a=q.nextElementSibling;a.style.display=a.style.display==='block'?'none':'block';});});
 </script>
 </body>
 </html>

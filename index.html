@@ -63,13 +63,17 @@ section{padding:64px 0}
 .sec-head p{color:var(--muted);font-size:17px;margin:0}
 .lotus{color:var(--gold);font-size:22px;letter-spacing:.5em;margin-bottom:6px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:1000px){.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.grid-4,.grid-2{grid-template-columns:1fr}}
 .card{background:var(--paper);border:1px solid #eadfc8;border-radius:var(--radius);padding:26px;box-shadow:0 4px 16px rgba(31,77,58,.06)}
 .card h3{margin:0 0 8px;font-size:21px}
 .card p{margin:0;color:#55503f;font-size:15.5px}
-.card .icon{width:52px;height:52px;border-radius:50%;background:#e9f0dd;display:flex;align-items:center;justify-content:center;font-size:25px;margin-bottom:14px}
+.card .icon{width:52px;height:52px;border-radius:50%;background:#e9f0dd;border:1px solid var(--gold);color:var(--forest);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:14px;font-family:Georgia,serif}
 .alt{background:#f1ead9}
 .act-card{background:var(--paper);border:1px solid #eadfc8;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
-.act-card img{width:100%;height:300px;object-fit:cover;object-position:top}
+.act-card img{width:100%;height:420px;object-fit:contain;background:#f7f1e1}
 .act-body{padding:22px;display:flex;flex-direction:column;gap:8px;flex:1}
 .act-body h3{margin:0;font-size:23px}
 .act-body p{margin:0;color:#55503f;font-size:15.5px}
@@ -82,9 +86,12 @@ section{padding:64px 0}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 @media(max-width:800px){.contact-grid{grid-template-columns:1fr}}
 .big-phone{font-family:Georgia,serif;font-size:clamp(26px,4vw,36px);color:var(--forest);text-decoration:none;font-weight:700}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:800px){.gallery{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.gallery{grid-template-columns:1fr}}
 .gallery img{width:100%;height:230px;object-fit:cover;border-radius:var(--radius);border:4px solid #fff;box-shadow:var(--shadow)}
 .faq-item{margin-bottom:12px}
+.faq-q::after{content:"+";float:right;color:var(--gold);font-size:22px}
 .faq-q{background:var(--paper);border:1px solid #eadfc8;padding:16px 20px;border-radius:var(--radius);cursor:pointer;font-weight:700;color:var(--forest);font-family:Georgia,serif;font-size:17px}
 .faq-a{display:none;padding:16px 20px;color:#55503f}
 .cta-band{background:var(--forest);color:#f5efe0;text-align:center;padding:56px 0}
@@ -127,21 +134,21 @@ footer a{color:#e9d9ae;text-decoration:none}
 <section id="services"><div class="shell">
 <div class="sec-head"><div class="lotus">❦</div><h2>Нашите услуги</h2>
 <p>Комбинация от медицински опит и допълващи методи — за баланс, комфорт и подкрепа на здравето във всяка възраст.</p></div>
-<div class="grid">
-<div class="card"><div class="icon">🩺</div><h3>Преглед при д-р Томова</h3><p>Първоначален и контролни прегледи с ехографска диагностика, оценка на лабораторни изследвания и индивидуални препоръки. Работим само с предварително записани часове.</p></div>
-<div class="card"><div class="icon">💻</div><h3>Компютърна диагностика</h3><p>Диагностика с апарати Life Stream и Sensitiv 500 Imago — цялостен поглед върху състоянието на организма, без болка и без облъчване.</p></div>
-<div class="card"><div class="icon">🌿</div><h3>Биорезонансна терапия</h3><p>Процедури за хармонизиране и подпомагане на естествените процеси в организма чрез честотен баланс.</p></div>
-<div class="card"><div class="icon">⚗️</div><h3>Хомеопатия</h3><p>Индивидуално подбрани хомеопатични средства, съобразени с цялостния профил на човека — за възрастни и деца.</p></div>
-<div class="card"><div class="icon">🤲</div><h3>Масажи и юмейхо</h3><p>Класически и лечебни масажи и юмейхо терапия за отпускане, стойка и подвижност. Нено Петров гостува в центъра няколко пъти месечно.</p></div>
-<div class="card"><div class="icon">🧘</div><h3>Лечебна гимнастика</h3><p>Упражнения за подвижност, стойка и възстановяване, съобразени с индивидуалното състояние.</p></div>
-<div class="card"><div class="icon">🍃</div><h3>Хранителни добавки</h3><p>Консултации и насоки за избор на добавки според нуждите — енергия, имунитет, възстановяване.</p></div>
-<div class="card"><div class="icon">👨‍👩‍👧</div><h3>За цялото семейство</h3><p>Индивидуален подход за всички възрасти, включително деца — от прегледа до редовните занимания в центъра.</p></div>
+<div class="grid grid-4">
+<div class="card"><div class="icon">✚</div><h3>Преглед при д-р Томова</h3><p>Първоначален и контролни прегледи с ехографска диагностика, оценка на лабораторни изследвания и индивидуални препоръки. Работим само с предварително записани часове.</p></div>
+<div class="card"><div class="icon">◈</div><h3>Компютърна диагностика</h3><p>Диагностика с апарати Life Stream и Sensitiv 500 Imago — цялостен поглед върху състоянието на организма, без болка и без облъчване.</p></div>
+<div class="card"><div class="icon">❦</div><h3>Биорезонансна терапия</h3><p>Процедури за хармонизиране и подпомагане на естествените процеси в организма чрез честотен баланс.</p></div>
+<div class="card"><div class="icon">α</div><h3>Хомеопатия</h3><p>Индивидуално подбрани хомеопатични средства, съобразени с цялостния профил на човека — за възрастни и деца.</p></div>
+<div class="card"><div class="icon">✿</div><h3>Масажи и юмейхо</h3><p>Класически и лечебни масажи и юмейхо терапия за отпускане, стойка и подвижност. Нено Петров гостува в центъра няколко пъти месечно.</p></div>
+<div class="card"><div class="icon">☯</div><h3>Лечебна гимнастика</h3><p>Упражнения за подвижност, стойка и възстановяване, съобразени с индивидуалното състояние.</p></div>
+<div class="card"><div class="icon">❧</div><h3>Хранителни добавки</h3><p>Консултации и насоки за избор на добавки според нуждите — енергия, имунитет, възстановяване.</p></div>
+<div class="card"><div class="icon">♥</div><h3>За цялото семейство</h3><p>Индивидуален подход за всички възрасти, включително деца — от прегледа до редовните занимания в центъра.</p></div>
 </div></div></section>
 
 <section id="activities" class="alt"><div class="shell">
 <div class="sec-head"><div class="lotus">❦</div><h2>Редовни занимания в центъра</h2>
 <p>Групови практики за възрастни и деца всяка седмица. Актуалният график и обявите се публикуват във <a href="https://www.facebook.com/healthcentrealfa" target="_blank" rel="noopener" style="color:var(--bordeaux)">Facebook страницата</a> на центъра.</p></div>
-<div class="grid">
+<div class="grid grid-2">
 <article class="act-card"><img src="images/qigong.webp" alt="Юан Чигонг в Здравен център Алфа" loading="lazy"><div class="act-body">
 <h3>Юан Чигонг</h3><p>Ефирна и красива практика за дълбоко единение с първичната енергия, природата и космоса. Водеща: Росица Петрова, инструктор по чигонг.</p>
 <p class="when">Сряда 18:45 · Неделя 11:30<br>Записване: <a href="tel:+359888860412">0888 86 04 12</a></p></div></article>
@@ -159,7 +166,7 @@ footer a{color:#e9d9ae;text-decoration:none}
 <section id="team"><div class="shell">
 <div class="sec-head"><div class="lotus">❦</div><h2>Нашият екип</h2>
 <p>Специалисти, обединени от идеята за внимателен и цялостен подход към човека.</p></div>
-<div class="grid">
+<div class="grid grid-4">
 <div class="card team-card"><div class="avatar">ПТ</div><h3>Д-р Пламенка Томова</h3><p>Вътрешни болести · Белодробни болести · Хомеопатия<br>Ръководител на центъра</p></div>
 <div class="card team-card"><div class="avatar">СТ</div><h3>Силвия Томова-Новкова</h3><p>Хомеопатия · Биорезонанс · Електронна гем терапия</p></div>
 <div class="card team-card"><div class="avatar">СИ</div><h3>Силвер Илиев</h3><p>Класически и лечебни масажи · Юмейхо · Лечебна гимнастика</p></div>
@@ -183,7 +190,6 @@ footer a{color:#e9d9ae;text-decoration:none}
 <img src="images/111.webp" alt="Чакалня в Здравен център Алфа" loading="lazy">
 <img src="images/222.webp" alt="Интериор на Здравен център Алфа" loading="lazy">
 <img src="images/444.webp" alt="Диагностичен кабинет в Здравен център Алфа" loading="lazy">
-<img src="images/masazh.webp" alt="Масаж в Здравен център Алфа" loading="lazy">
 <img src="images/555.webp" alt="Апаратура за биорезонансна диагностика" loading="lazy">
 </div></div></section>
 
